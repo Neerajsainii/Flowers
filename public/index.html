@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#140f15">
+  <meta name="description" content="A rotating bouquet of lilies and roses, drawn in text, with a blue butterfly.">
+  <title>Flowers in Motion</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="playback.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Field notes <span aria-hidden="true">/</span> 01</p>
+      <h1>Flowers<br><em>in motion.</em></h1>
+      <p class="description" id="description">Lilies, roses, and a blue butterfly, drawn one character at a time.</p>
+    </header>
+    <figure>
+      <video controls muted loop playsinline preload="none" poster="flowers.webp"
+        width="720" height="1280" aria-label="Flowers in Motion, silent animation" aria-describedby="description"
+        src="flowers.mp4">
+        Your browser does not support embedded video.
+      </video>
+      <figcaption><span>01 / ASCII bouquet</span><a href="flowers.mp4">Open MP4</a></figcaption>
+    </figure>
+  </main>
+</body>
+</html>
